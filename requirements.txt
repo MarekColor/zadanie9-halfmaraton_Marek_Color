@@ -1,0 +1,8 @@
+streamlit
+openai
+langfuse
+boto3
+joblib
+scikit-learn
+numpy
+python-dotenv
